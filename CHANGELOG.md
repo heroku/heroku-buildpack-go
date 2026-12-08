@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+* Add go1.27.5
+* go1.27 defaults to 1.27.5
+* Add go1.26.12
+* go1.26 defaults to 1.26.12
 
 ## [v240] - 2026-11-10
 
