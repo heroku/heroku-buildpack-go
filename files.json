@@ -1783,6 +1783,14 @@
     "SHA": "6c2f29b458b5add0835f18b776f69c8881a6d88428f1484a6da55755e620757e",
     "URL": "https://go.dev/dl/go1.26.11.linux-arm64.tar.gz"
   },
+  "go1.26.12.linux-amd64.tar.gz": {
+    "SHA": "625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f",
+    "URL": "https://go.dev/dl/go1.26.12.linux-amd64.tar.gz"
+  },
+  "go1.26.12.linux-arm64.tar.gz": {
+    "SHA": "f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428",
+    "URL": "https://go.dev/dl/go1.26.12.linux-arm64.tar.gz"
+  },
   "go1.26.2.linux-amd64.tar.gz": {
     "SHA": "990e6b4bbba816dc3ee129eaeaf4b42f17c2800b88a2166c265ac1a200262282",
     "URL": "https://go.dev/dl/go1.26.2.linux-amd64.tar.gz"
@@ -1886,6 +1894,14 @@
   "go1.27.4.linux-arm64.tar.gz": {
     "SHA": "3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92",
     "URL": "https://go.dev/dl/go1.27.4.linux-arm64.tar.gz"
+  },
+  "go1.27.5.linux-amd64.tar.gz": {
+    "SHA": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+    "URL": "https://go.dev/dl/go1.27.5.linux-amd64.tar.gz"
+  },
+  "go1.27.5.linux-arm64.tar.gz": {
+    "SHA": "6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb",
+    "URL": "https://go.dev/dl/go1.27.5.linux-arm64.tar.gz"
   },
   "golangci-lint-1.20.0-linux-amd64.tar.gz": {
     "SHA": "5a638cba74fbfb6e11b9dce38e8caf3f18e998b6548118116d631ebcae3ebac5",
